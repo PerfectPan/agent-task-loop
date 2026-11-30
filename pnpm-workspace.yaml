@@ -38,3 +38,6 @@ peerDependencyRules:
   allowedVersions:
     vite: '*'
     vitest: '*'
+    # @earendil-works/chord@1.5.2 (transitive via @rivus/agent@0.23.0) pins exact react@19.3.0
+    # (relaxed to ^19.3.0 in chord@1.7.0); allow 19.3.x until @rivus/agent migrates its Pi SDK pins.
+    '@earendil-works/chord>react': '^19.3.0'

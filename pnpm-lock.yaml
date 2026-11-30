@@ -244,11 +244,11 @@ importers:
         specifier: ^8.5.2
         version: 8.5.3(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@7.0.2)
       '@rivus/agent-kit':
-        specifier: 0.26.0
-        version: 0.26.0(effect@4.1.5)
+        specifier: 0.29.0
+        version: 0.29.0(effect@4.1.5)
       '@rivus/agent-kit-collab':
-        specifier: 0.26.0
-        version: 0.26.0(@rivus/agent-kit@0.26.0(effect@4.1.5))(effect@4.1.5)
+        specifier: 0.29.0
+        version: 0.29.0(@rivus/agent-kit@0.29.0(effect@4.1.5))(effect@4.1.5)
       '@rivus/agent-room':
         specifier: workspace:*
         version: link:../../packages/agent-room
@@ -393,8 +393,8 @@ importers:
   packages/agent-finder-cli:
     dependencies:
       '@rivus/agent-kit':
-        specifier: 0.26.0
-        version: 0.26.0(effect@4.1.1)
+        specifier: 0.29.0
+        version: 0.29.0(effect@4.1.5)
       citty:
         specifier: ^0.2.2
         version: 0.2.2
@@ -439,11 +439,11 @@ importers:
   packages/agent-task-loop:
     dependencies:
       '@rivus/agent-kit':
-        specifier: 0.26.0
-        version: 0.26.0(effect@4.1.5)
+        specifier: 0.29.0
+        version: 0.29.0(effect@4.1.5)
       '@rivus/agent-kit-collab':
-        specifier: 0.26.0
-        version: 0.26.0(@rivus/agent-kit@0.26.0(effect@4.1.5))(effect@4.1.5)
+        specifier: 0.29.0
+        version: 0.29.0(@rivus/agent-kit@0.29.0(effect@4.1.5))(effect@4.1.5)
       citty:
         specifier: ^0.2.2
         version: 0.2.2
@@ -820,6 +820,10 @@ packages:
 
   '@decimalturn/toml-patch@3.3.2':
     resolution: {integrity: sha512-UUsjKkIJWC4JwhAK7IUMZeN4TjjtCWapAkdIuvllT3/fYcNooDQ0HtwgGDV77ew+arh/15hazN9M9/oSNV+PDg==}
+    engines: {node: '>=16'}
+
+  '@decimalturn/toml-patch@3.3.4':
+    resolution: {integrity: sha512-tdARniW9jYOcP65G7/7PDL2Zh4jTJXW3gqpEIgflBhHzsQ6DF95msULoL4s4jIBZ1ygbAG1jnHScmGEVd+nliw==}
     engines: {node: '>=16'}
 
   '@earendil-works/chord@1.5.2':
@@ -2837,12 +2841,12 @@ packages:
       effect:
         optional: true
 
-  '@rivus/agent-kit-collab@0.26.0':
-    resolution: {integrity: sha512-BmPRIycevaYFT8b9nIVEVBRwRLA7nl+yUBt7qTaJa2683EdYl5VKFGoA3E+iuWe4Tfh3VcXlgc9HM0/MHhUmBA==}
+  '@rivus/agent-kit-collab@0.29.0':
+    resolution: {integrity: sha512-sj8ZNUWbxxtydKz74t8pCFF3ux3qrwjVRRMNrs4t0UPqfF2NqG1GejiTyDhj+0O848FVl6zTdm03SPCeUqUz+w==}
     engines: {node: '>=22.13'}
     peerDependencies:
-      '@rivus/agent-kit': ^0.26.0
-      effect: 4.1.1
+      '@rivus/agent-kit': ^0.29.0
+      effect: ^4.0.0
     peerDependenciesMeta:
       effect:
         optional: true
@@ -2856,11 +2860,11 @@ packages:
       effect:
         optional: true
 
-  '@rivus/agent-kit@0.26.0':
-    resolution: {integrity: sha512-jMiYidd3R9KcULai0525ALJhbFW937mA8SLvQypk7RbprpVZ65IhF7JEfc4gqYK76/mfd2chGqdU9h1q87jyMw==}
+  '@rivus/agent-kit@0.29.0':
+    resolution: {integrity: sha512-QqpLYl8VRKIbp8p4UlugyJKB4pdc+oyC+/aKUB72HPiz4FvyzK9sdQHiJ+TDvhbVXPeZLI20UhnSrgpqv2/v9w==}
     engines: {node: '>=22.13'}
     peerDependencies:
-      effect: 4.1.1
+      effect: ^4.0.0
     peerDependenciesMeta:
       effect:
         optional: true
@@ -6116,6 +6120,8 @@ snapshots:
 
   '@decimalturn/toml-patch@3.3.2': {}
 
+  '@decimalturn/toml-patch@3.3.4': {}
+
   '@earendil-works/chord@1.5.2(esbuild@0.28.2)(react@19.3.1)':
     dependencies:
       '@earendil-works/pi-schema': 1.5.2
@@ -7904,9 +7910,9 @@ snapshots:
     optionalDependencies:
       effect: 4.1.1
 
-  '@rivus/agent-kit-collab@0.26.0(@rivus/agent-kit@0.26.0(effect@4.1.5))(effect@4.1.5)':
+  '@rivus/agent-kit-collab@0.29.0(@rivus/agent-kit@0.29.0(effect@4.1.5))(effect@4.1.5)':
     dependencies:
-      '@rivus/agent-kit': 0.26.0(effect@4.1.5)
+      '@rivus/agent-kit': 0.29.0(effect@4.1.5)
       zod: 4.6.7
     optionalDependencies:
       effect: 4.1.5
@@ -7922,27 +7928,18 @@ snapshots:
     optionalDependencies:
       effect: 4.1.1
 
-  '@rivus/agent-kit@0.26.0(effect@4.1.1)':
+  '@rivus/agent-kit@0.29.0(effect@4.1.5)':
     dependencies:
-      '@agentclientprotocol/sdk': 1.9.0(zod@4.6.7)
-      '@decimalturn/toml-patch': 3.3.2
-      es-toolkit: 1.53.2
-      jsonc-parser: 3.3.1
-      shell-quote: 1.12.0
-      zod: 4.6.7
-    optionalDependencies:
-      effect: 4.1.1
-
-  '@rivus/agent-kit@0.26.0(effect@4.1.5)':
-    dependencies:
-      '@agentclientprotocol/sdk': 1.9.0(zod@4.6.7)
-      '@decimalturn/toml-patch': 3.3.2
+      '@agentclientprotocol/sdk': 2.9.1(zod@4.6.7)
+      '@decimalturn/toml-patch': 3.3.4
       es-toolkit: 1.53.2
       jsonc-parser: 3.3.1
       shell-quote: 1.12.0
       zod: 4.6.7
     optionalDependencies:
       effect: 4.1.5
+    transitivePeerDependencies:
+      - '@modelcontextprotocol/server'
 
   '@rivus/agent@0.23.0(@agentclientprotocol/sdk@1.5.1(zod@4.6.7))(@aws-sdk/credential-provider-node@3.972.84)(@modelcontextprotocol/sdk@1.32.2(supports-color@8.1.1)(zod@4.6.7))(@smithy/signature-v4@5.7.4)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(react@19.3.1)(supports-color@8.1.1)(undici@8.12.4)(zod@4.6.7)':
     dependencies:

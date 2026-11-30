@@ -62,10 +62,10 @@
     "test:watch": "vp test watch"
   },
   "dependencies": {
-    "@rivus/agent-kit": "0.25.0",
-    "@rivus/agent-kit-collab": "0.25.0",
+    "@rivus/agent-kit": "0.29.0",
+    "@rivus/agent-kit-collab": "0.29.0",
     "citty": "^0.2.2",
-    "effect": "4.1.1",
+    "effect": "4.1.5",
     "execa": "^10.2.1",
     "ink": "^8.0.0",
     "react": "^19.3.1",

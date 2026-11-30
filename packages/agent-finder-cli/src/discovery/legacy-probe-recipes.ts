@@ -2,11 +2,11 @@ import type { CodingAgentId } from '@rivus/agent-kit/catalog';
 import { versionFromOutput, type ProbeRecipe } from '@rivus/agent-kit/discovery';
 
 /**
- * Probe recipes for the 20 agents the MoonBit catalog listed beyond the 7 the kit supports. Each is a field-for-field
- * port of one spec in the deleted `agent_discovery_core/catalog/providers.mbt`: `id`→`agent`, `display_name`→
- * `displayName`, `kind`→`kind`, `commands`→`commands`, `config_paths`→`configPaths`, `app_paths`→`appPaths`,
- * `mcp_paths`→`mcpConfigPaths`, the cli constructor's `--version` probe→`version`, and `warnings` verbatim.
- * No agent carries an auth probe, because the MoonBit scanner had none.
+ * Probe recipes for the 19 agents the MoonBit catalog listed beyond the ones the kit detects with its own built-in
+ * recipes. Each is a field-for-field port of one spec in the deleted `agent_discovery_core/catalog/providers.mbt`:
+ * `id`→`agent`, `display_name`→`displayName`, `kind`→`kind`, `commands`→`commands`, `config_paths`→`configPaths`,
+ * `app_paths`→`appPaths`, `mcp_paths`→`mcpConfigPaths`, the cli constructor's `--version` probe→`version`, and
+ * `warnings` verbatim. No agent carries an auth probe, because the MoonBit scanner had none.
  */
 
 /** `<command> --version`, the only version probe the MoonBit catalog ever ran, read with the kit's default parser. */
@@ -40,7 +40,7 @@ function probe(
   };
 }
 
-/** The MoonBit catalog's agents in catalog order, minus the six the kit detects with its own built-in recipes. */
+/** The MoonBit catalog's agents in catalog order, minus the ones the kit detects with its own built-in recipes. */
 export const legacyProbeRecipes: Readonly<Record<string, ProbeRecipe>> = {
   openhands: probe(
     'app',
@@ -143,7 +143,6 @@ export const legacyProbeRecipes: Readonly<Record<string, ProbeRecipe>> = {
     [],
     ['Neovate provider metadata needs validation.'],
   ),
-  qoder: probe('cli', 'qoder', 'Qoder', ['qoder'], ['~/.qoder'], [], [], ['Qoder provider metadata needs validation.']),
   zencoder: probe(
     'cli',
     'zencoder',

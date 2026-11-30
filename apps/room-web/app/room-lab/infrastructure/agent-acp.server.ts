@@ -206,6 +206,10 @@ function describePromptError(error: PromptError): string {
   switch (error._tag) {
     case 'TurnInProgress':
       return `the session's turn ${error.turn} is still running`;
+    case 'TurnActive':
+      return error.sessionId === undefined
+        ? `another session open is in flight on the ${error.agent} connection`
+        : `another session (${error.sessionId}) on the ${error.agent} connection is still running a turn`;
     case 'SessionClosed':
       return `the session is closed (${error.reason})`;
     case 'CancelUnsettled':

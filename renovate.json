@@ -50,8 +50,16 @@
       "groupName": "npm major"
     },
     {
-      "extends": ["packages:vitePlus"],
-      "groupName": "vite-plus toolchain"
+      "matchPackageNames": ["vite-plus"],
+      "groupName": "vite-plus toolchain",
+      "prBodyNotes": [
+        "Align the `vite` (`@voidzero-dev/vite-plus-core`) and `vitest` catalog entries with `npm view vite-plus@<version> dependencies` before merging."
+      ]
+    },
+    {
+      "description": "vitest and @voidzero-dev/vite-plus-core must equal vite-plus's exact dependencies, so they move only with a vite-plus upgrade.",
+      "matchPackageNames": ["vitest", "@vitest/**", "@voidzero-dev/vite-plus-core"],
+      "enabled": false
     },
     {
       "matchPackageNames": ["@rivus/*"],
@@ -71,7 +79,7 @@
       "groupName": "pnpm"
     },
     {
-      "matchDepTypes": ["engines", "devEngines.runtime"],
+      "matchDepTypes": ["engines", "devEngines.runtime", "peerDependencies"],
       "enabled": false
     },
     {

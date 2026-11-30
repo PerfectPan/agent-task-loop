@@ -27,7 +27,7 @@
     "@perfectpan/lint-config": "github:PerfectPan/lint-config#v0.9.1",
     "vite-plus": "catalog:",
     "jscpd": "5.4.3",
-    "knip": "6.46.1"
+    "knip": "6.48.0"
   },
   "devEngines": {
     "runtime": [

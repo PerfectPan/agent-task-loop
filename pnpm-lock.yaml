@@ -244,11 +244,11 @@ importers:
         specifier: ^8.5.2
         version: 8.5.3(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)(typescript@7.0.2)
       '@rivus/agent-kit':
-        specifier: 0.29.0
-        version: 0.29.0(effect@4.1.5)
+        specifier: 0.30.0
+        version: 0.30.0(effect@4.2.0)
       '@rivus/agent-kit-collab':
-        specifier: 0.29.0
-        version: 0.29.0(@rivus/agent-kit@0.29.0(effect@4.1.5))(effect@4.1.5)
+        specifier: 0.30.0
+        version: 0.30.0(@rivus/agent-kit@0.30.0(effect@4.2.0))(effect@4.2.0)
       '@rivus/agent-room':
         specifier: workspace:*
         version: link:../../packages/agent-room
@@ -298,8 +298,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       effect:
-        specifier: 4.1.5
-        version: 4.1.5
+        specifier: 4.2.0
+        version: 4.2.0
       isbot:
         specifier: ^5.2.3
         version: 5.2.4
@@ -393,8 +393,8 @@ importers:
   packages/agent-finder-cli:
     dependencies:
       '@rivus/agent-kit':
-        specifier: 0.29.0
-        version: 0.29.0(effect@4.1.5)
+        specifier: 0.30.0
+        version: 0.30.0(effect@4.2.0)
       citty:
         specifier: ^0.2.2
         version: 0.2.2
@@ -439,17 +439,17 @@ importers:
   packages/agent-task-loop:
     dependencies:
       '@rivus/agent-kit':
-        specifier: 0.29.0
-        version: 0.29.0(effect@4.1.5)
+        specifier: 0.30.0
+        version: 0.30.0(effect@4.2.0)
       '@rivus/agent-kit-collab':
-        specifier: 0.29.0
-        version: 0.29.0(@rivus/agent-kit@0.29.0(effect@4.1.5))(effect@4.1.5)
+        specifier: 0.30.0
+        version: 0.30.0(@rivus/agent-kit@0.30.0(effect@4.2.0))(effect@4.2.0)
       citty:
         specifier: ^0.2.2
         version: 0.2.2
       effect:
-        specifier: 4.1.5
-        version: 4.1.5
+        specifier: 4.2.0
+        version: 4.2.0
       execa:
         specifier: ^10.2.1
         version: 10.2.1
@@ -2841,11 +2841,11 @@ packages:
       effect:
         optional: true
 
-  '@rivus/agent-kit-collab@0.29.0':
-    resolution: {integrity: sha512-sj8ZNUWbxxtydKz74t8pCFF3ux3qrwjVRRMNrs4t0UPqfF2NqG1GejiTyDhj+0O848FVl6zTdm03SPCeUqUz+w==}
+  '@rivus/agent-kit-collab@0.30.0':
+    resolution: {integrity: sha512-J5Khc4yYB0X+/6hc9VnNTK4BGEmDF9d3rmCBIl1n4vF9MLBpywcqKaerBABU7nCuUymO7JjjPgy44ZKy+LupOg==}
     engines: {node: '>=22.13'}
     peerDependencies:
-      '@rivus/agent-kit': ^0.29.0
+      '@rivus/agent-kit': ^0.30.0
       effect: ^4.0.0
     peerDependenciesMeta:
       effect:
@@ -2860,8 +2860,8 @@ packages:
       effect:
         optional: true
 
-  '@rivus/agent-kit@0.29.0':
-    resolution: {integrity: sha512-QqpLYl8VRKIbp8p4UlugyJKB4pdc+oyC+/aKUB72HPiz4FvyzK9sdQHiJ+TDvhbVXPeZLI20UhnSrgpqv2/v9w==}
+  '@rivus/agent-kit@0.30.0':
+    resolution: {integrity: sha512-teRX/FiCfN0D9m096E4oBG1AsWVgtQyWhzkL84RAIN4AsZp4/AQNdxOJLVmO+5QeWf6/IAxM4BQde5b5o9htKQ==}
     engines: {node: '>=22.13'}
     peerDependencies:
       effect: ^4.0.0
@@ -3920,8 +3920,8 @@ packages:
   effect@4.1.1:
     resolution: {integrity: sha512-XYu65BrcmNqu5i7PPvP4dqL+R5ma37zIsfuSPjcn78mog+6e5PkilNg7Xo+pBpjXJYlWEIpH4j91tMrfW05CMw==}
 
-  effect@4.1.5:
-    resolution: {integrity: sha512-xyR20KhQI0vg2gD8ILUSQRTTESEYJ0JKdP+QD8J37xbwPTqXRxFM/l0+vUVD9fuSvoYruoTqyt33C4FZv1s4TQ==}
+  effect@4.2.0:
+    resolution: {integrity: sha512-F5lnrhVrAME4UWzeguo4Wi7PEKzWB9hLWa23FU1ZN5j3mY0EgJkLw0Oi+7Xu06IS+ek6Lyhop1lT3mN0+f6yvQ==}
 
   electron-to-chromium@1.5.416:
     resolution: {integrity: sha512-K6bvB2BjnNrugtIih6ewlbBI9DXa976jIdiIlRLHhBoEI9a4JaQjjHyF+A1IQI543aQYR4LnmOrT/K5fZj0aPA==}
@@ -7910,12 +7910,12 @@ snapshots:
     optionalDependencies:
       effect: 4.1.1
 
-  '@rivus/agent-kit-collab@0.29.0(@rivus/agent-kit@0.29.0(effect@4.1.5))(effect@4.1.5)':
+  '@rivus/agent-kit-collab@0.30.0(@rivus/agent-kit@0.30.0(effect@4.2.0))(effect@4.2.0)':
     dependencies:
-      '@rivus/agent-kit': 0.29.0(effect@4.1.5)
+      '@rivus/agent-kit': 0.30.0(effect@4.2.0)
       zod: 4.6.7
     optionalDependencies:
-      effect: 4.1.5
+      effect: 4.2.0
 
   '@rivus/agent-kit@0.25.0(effect@4.1.1)':
     dependencies:
@@ -7928,7 +7928,7 @@ snapshots:
     optionalDependencies:
       effect: 4.1.1
 
-  '@rivus/agent-kit@0.29.0(effect@4.1.5)':
+  '@rivus/agent-kit@0.30.0(effect@4.2.0)':
     dependencies:
       '@agentclientprotocol/sdk': 2.9.1(zod@4.6.7)
       '@decimalturn/toml-patch': 3.3.4
@@ -7937,7 +7937,7 @@ snapshots:
       shell-quote: 1.12.0
       zod: 4.6.7
     optionalDependencies:
-      effect: 4.1.5
+      effect: 4.2.0
     transitivePeerDependencies:
       - '@modelcontextprotocol/server'
 
@@ -8842,7 +8842,7 @@ snapshots:
 
   effect@4.1.1: {}
 
-  effect@4.1.5: {}
+  effect@4.2.0: {}
 
   electron-to-chromium@1.5.416: {}
 

@@ -123,8 +123,9 @@ Only published packages get changesets. Private workspace packages (`private: tr
   matching `minimumReleaseAgeExclude`; the kit/Effect group below overrides that exemption. `rangeStrategy: "bump"`
   updates declared ranges and regenerates the pnpm lockfile through `pnpm install`.
 
-  The catch-all groups separate minor/patch updates from majors. Later rules give the `packages:vitePlus`
-  toolchain its own group, and `@rivus/agent-kit`, `@rivus/agent-kit-collab` and `effect` a shared group with
+  The catch-all groups separate minor/patch updates from majors. The `vite-plus` toolchain (`vite-plus`, `vite`,
+  `vitest`, `@voidzero-dev/vite-plus-core`) is disabled for bot PRs and upgraded manually with `vp migrate`. Later
+  rules give `@rivus/agent-kit`, `@rivus/agent-kit-collab` and `effect` a shared group with
   `minimumReleaseAge: "7 days"` and `separateMajorMinor: false`. The group rule follows the owned-package exemption
   so all three retain the seven-day wait, including third-party Effect.
 
@@ -152,8 +153,9 @@ Only published packages get changesets. Private workspace packages (`private: tr
 - **Security updates are a separate handoff**: dependency graph and Dependabot alerts are managed separately in
   [repository security settings](https://github.com/PerfectPan/agent-task-loop/settings/security_analysis);
   `renovate.json` does not enable them and removing `.github/dependabot.yml` only changes routine version updates.
-  Existing `osvVulnerabilityAlerts` and `vulnerabilityAlerts.rangeStrategy: "bump"` request Renovate security
-  fixes, which can bypass release-age and schedule limits, but OSV checks do not prove access to GitHub alerts.
+  Existing `osvVulnerabilityAlerts`, `vulnerabilityAlerts.rangeStrategy: "bump"`, and
+  `vulnerabilityAlerts.minimumReleaseAge: "2 days"` (above `pnpm-workspace.yaml`'s one-day install policy) request
+  Renovate security fixes that bypass the weekly schedule, but OSV checks do not prove access to GitHub alerts.
   Before selecting Renovate as the sole security-PR owner, enable dependency graph and alerts, verify the
   installation's Dependabot alerts read permission, and record a hosted run that reads repository alerts and
   produces the applicable fix with passing CI. Keep any enabled Dependabot security updates in place until that

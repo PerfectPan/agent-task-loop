@@ -73,8 +73,8 @@ describe('@rivus/agent-finder-cli', () => {
 
     expect(result.status).toBe(0);
     const json = JSON.parse(result.stdout) as { agent: string; status: string }[];
-    // The kit's 14 built-in agents plus the 19 the CLI carries as its own probe recipes.
-    expect(json).toHaveLength(33);
+    // The kit's 19 built-in agents plus the 19 the CLI carries as its own probe recipes.
+    expect(json).toHaveLength(38);
     expect(json.map((installation) => installation.agent)).toContain('codex');
     expect(json.map((installation) => installation.agent)).toContain('grok');
     expect(json.map((installation) => installation.agent)).toContain('amp');
@@ -87,7 +87,7 @@ describe('@rivus/agent-finder-cli', () => {
     const result = runCli(['doctor']);
 
     expect(result.status).toBe(0);
-    expect(result.stdout).toContain('Total providers: 33');
+    expect(result.stdout).toContain('Total providers: 38');
     expect(result.stdout).toContain('Runnable:');
   });
 });
